@@ -1,0 +1,60 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:black;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ccc;
+}
+
+.about{
+padding:40px;
+text-align:center;
+}
+
+.gallery{
+padding:40px;
+text-align:center;
+}
+
+.image-grid{
+display:grid;
+grid-template-columns: repeat(2, 1fr);
+gap:20px;
+max-width:700px;
+margin:auto;
+}
+
+.image-grid img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.image-grid img:hover{
+transform:scale(1.05);
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:40px;
+}
+
